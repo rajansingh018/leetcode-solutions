@@ -404,6 +404,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [2679-sum-in-a-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2974-minimum-number-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/rajansingh018/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajansingh018/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -495,6 +496,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [3019-number-of-changing-keys](https://github.com/rajansingh018/leetcode-solutions/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rajansingh018/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/rajansingh018/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajansingh018/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/rajansingh018/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajansingh018/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Memoization
@@ -534,6 +536,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [1021-remove-outermost-parentheses](https://github.com/rajansingh018/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rajansingh018/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/rajansingh018/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rajansingh018/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
