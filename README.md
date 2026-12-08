@@ -185,6 +185,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0263-ugly-number](https://github.com/rajansingh018/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/rajansingh018/leetcode-solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/rajansingh018/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/rajansingh018/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/rajansingh018/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/rajansingh018/leetcode-solutions/tree/master/0509-fibonacci-number) |
@@ -703,6 +704,7 @@ I regularly update this repository as I solve new LeetCode problems.
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/rajansingh018/leetcode-solutions/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
