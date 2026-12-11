@@ -190,6 +190,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0319-bulb-switcher](https://github.com/rajansingh018/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/rajansingh018/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/rajansingh018/leetcode-solutions/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/rajansingh018/leetcode-solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/rajansingh018/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/rajansingh018/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0728-self-dividing-numbers](https://github.com/rajansingh018/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
@@ -405,6 +406,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0054-spiral-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rajansingh018/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/rajansingh018/leetcode-solutions/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/rajansingh018/leetcode-solutions/tree/master/0415-add-strings) |
 | [0735-asteroid-collision](https://github.com/rajansingh018/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/rajansingh018/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
@@ -487,6 +489,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0344-reverse-string](https://github.com/rajansingh018/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/rajansingh018/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/rajansingh018/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [0415-add-strings](https://github.com/rajansingh018/leetcode-solutions/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/rajansingh018/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/rajansingh018/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0709-to-lower-case](https://github.com/rajansingh018/leetcode-solutions/tree/master/0709-to-lower-case) |
