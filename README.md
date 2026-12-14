@@ -95,6 +95,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0540-single-element-in-a-sorted-array](https://github.com/rajansingh018/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rajansingh018/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/rajansingh018/leetcode-solutions/tree/master/0561-array-partition) |
+| [0682-baseball-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/rajansingh018/leetcode-solutions/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/rajansingh018/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0821-shortest-distance-to-a-character](https://github.com/rajansingh018/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
@@ -411,6 +412,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0059-spiral-matrix-ii](https://github.com/rajansingh018/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/rajansingh018/leetcode-solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/rajansingh018/leetcode-solutions/tree/master/0415-add-strings) |
+| [0682-baseball-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/rajansingh018/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/rajansingh018/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
@@ -553,6 +555,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0402-remove-k-digits](https://github.com/rajansingh018/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/rajansingh018/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/rajansingh018/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/rajansingh018/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/rajansingh018/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/rajansingh018/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rajansingh018/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
