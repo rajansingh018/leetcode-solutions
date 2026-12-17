@@ -105,6 +105,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0977-squares-of-a-sorted-array](https://github.com/rajansingh018/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/rajansingh018/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rajansingh018/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/rajansingh018/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/rajansingh018/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -308,6 +309,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [0451-sort-characters-by-frequency](https://github.com/rajansingh018/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/rajansingh018/leetcode-solutions/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajansingh018/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/rajansingh018/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajansingh018/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajansingh018/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -460,6 +462,7 @@ I regularly update this repository as I solve new LeetCode problems.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rajansingh018/leetcode-solutions/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
 ## Sliding Window
 |  |
 | ------- |
@@ -711,6 +714,7 @@ I regularly update this repository as I solve new LeetCode problems.
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/rajansingh018/leetcode-solutions/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
 ## Z Algorithm
 |  |
 | ------- |
