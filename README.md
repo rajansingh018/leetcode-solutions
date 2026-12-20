@@ -315,6 +315,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/rajansingh018/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajansingh018/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1859-sorting-the-sentence](https://github.com/rajansingh018/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajansingh018/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2418-sort-the-people](https://github.com/rajansingh018/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [2679-sum-in-a-matrix](https://github.com/rajansingh018/leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
@@ -469,6 +470,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | ------- |
 | [0075-sort-colors](https://github.com/rajansingh018/leetcode-solutions/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/rajansingh018/leetcode-solutions/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/rajansingh018/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## Sliding Window
 |  |
 | ------- |
@@ -524,6 +526,7 @@ I regularly update this repository as I solve new LeetCode problems.
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/rajansingh018/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rajansingh018/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/rajansingh018/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1859-sorting-the-sentence](https://github.com/rajansingh018/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/rajansingh018/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rajansingh018/leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rajansingh018/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
